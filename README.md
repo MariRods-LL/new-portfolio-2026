@@ -16,6 +16,9 @@ Portfólio pessoal desenvolvido para apresentar meus projetos, habilidades, cert
 
 O projeto utiliza **React.js** no Front-end e **Node.js com Express** no Back-end, incluindo uma API para recebimento de mensagens através de um formulário de contato integrado ao serviço de e-mail Resend.
 
+
+(Aviso:  Esse projeto segue em desenvolvimento)
+
 ---
 
 ## Tecnologias utilizadas
@@ -144,6 +147,8 @@ Desenvolvido como projeto pessoal de portfólio e evolução profissional na ár
 Personal portfolio developed to showcase my projects, technical skills, certificates, and experience in software development.
 
 The project uses **React.js** on the Front-end and **Node.js with Express** on the Back-end, including a REST API for receiving contact messages through a form integrated with the Resend email service.
+
+(Notice: This project is still under development)(Notice: This project is still under development)
 
 ---
 

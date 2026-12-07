@@ -4,6 +4,10 @@
 
 ---
 
+![1796670697088](image/README/1796670697088.png)
+
+
+
 # 🇧🇷 Versão em Português
 
 ## Sobre o projeto

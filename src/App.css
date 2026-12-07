@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+ background-color: #151515;
+ background-size: cover;
+  color: #fff;
+  
+
+}
+
+html {
+    scroll-behavior: smooth;
+     overflow-x: hidden !important;
+}
+
+
+section {
+    padding: 20px 5%;
+    min-height: 300px;
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.about-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+   filter: drop-shadow(3px 3px 13px rgb(242, 239, 239));
+}
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    gap: 20px;
+}
+#contact-form input, #contact-form textarea {
+    background-color: #151515;
+    color: #fff;
+    border: 1px solid #333;
+    padding: 10px;  
+    border-radius: 5px;
+}
+#contact-form button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 100px;
+    margin: 0 auto;
+}
+#contact-form button:hover {
+    background-color: #339ca9;
+}
+
+.contact-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+
+}
+.contact-social a {
+    color: #fff;
+    transition: color 0.3s;
+}
+.contact-social a:hover {
+    filter: drop-shadow(3px 3px 13px rgb(49, 169, 255));
+}
+.contact-heading {
+    color: #fff;
+    transition: color 0.3s;
+    margin: 0 auto;
+}

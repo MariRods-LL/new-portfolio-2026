@@ -1,0 +1,20 @@
+.certificados {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Cria 3 colunas de tamanho igual */
+  gap: 20px; /* Espaçamento entre as imagens */
+  margin: 30px;
+  width: 100%; 
+}
+
+/* Estilize a imagem individualmente */
+.certificados img {
+  width: 70%; /* A imagem ocupa toda a largura da sua coluna */
+  height: auto; /* Mantém a proporção da imagem */
+  object-fit: cover; /* Opcional: preenche a área sem distorcer */
+  transition: all 0.3s ease-in-out;
+}
+.certificados img:hover {
+  transform: scale(1.1);
+  box-shadow: inset 10px 27px 34px #000000a3, 0px 0px 20px #194556;
+}
+

@@ -1,0 +1,31 @@
+#skills ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 10px;
+}
+#skills ul li{
+    font-size: 1.4rem;
+    border: 1px solid #45454552;
+    border-radius: 8px;
+    width: 60%;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    height: 60px;
+    padding: 15px;
+    margin: 10px;
+    background-color: #242d2d;
+    box-shadow: inset 10px 27px 34px #0000005c;
+    transition: all 0.3s ease-in-out;
+   
+}
+
+#skills ul li:hover{
+    transform: scale(1.1);
+    box-shadow: inset 10px 27px 34px #000000a3, 0px 0px 20px #194556;
+}

@@ -1,0 +1,17 @@
+
+#projetos {
+    box-sizing: border-box;
+}
+
+#projetos #Right {
+    align-self: flex-end;
+    box-sizing: border-box;
+    width: 65%;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    #projetos #Right {
+        width: 100%;
+    }
+}

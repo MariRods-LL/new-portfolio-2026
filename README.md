@@ -148,7 +148,7 @@ Personal portfolio developed to showcase my projects, technical skills, certific
 
 The project uses **React.js** on the Front-end and **Node.js with Express** on the Back-end, including a REST API for receiving contact messages through a form integrated with the Resend email service.
 
-(Notice: This project is still under development)(Notice: This project is still under development)
+(Notice: This project is still under development)
 
 ---
 

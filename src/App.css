@@ -1,12 +1,37 @@
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
- background-color: #151515;
- background-size: cover;
+  font-family: 'Inter', sans-serif;
+  background-color: #151515;
   color: #fff;
-  
-
+  position: relative;
 }
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('./assets/531249-2246353393.jpg');
+  background-size: cover;
+  opacity: 0.2; /* Ajuste aqui */
+  z-index: -1;
+}
+
+
+
+/* Títulos */
+h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Exemplo de destaque */
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
 
 html {
     scroll-behavior: smooth;

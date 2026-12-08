@@ -1,6 +1,6 @@
 import { z } from "zod";
-
 import { sendEmail } from "../services/email.service.js";
+import { verifyTurnstile } from "../services/turnstile.service.js";
 
 const contactSchema = z.object({
 
@@ -29,28 +29,56 @@ const contactSchema = z.object({
 
 export async function sendContact(req, res) {
 
-    const valid = contactSchema.safeParse(req.body);
-    
+    const body = req.body ?? {};
+
+    // 1. Verificar Honeypot
     if (
-    typeof req.body.website === "string" &&
-    req.body.website.trim() !== ""
-) {
-    return res.status(200).json({
-        sucesso: true,
-        mensagem: "Mensagem enviada com sucesso!"
-    });
-}
+        typeof body.website === "string" &&
+        body.website.trim() !== ""
+    ) {
+        return res.status(200).json({
+            sucesso: true,
+            mensagem: "Mensagem enviada com sucesso!"
+        });
+    }
+
+    // 2. Validar os campos
+    const valid = contactSchema.safeParse(body);
 
     if (!valid.success) {
-
         return res.status(400).json({
             sucesso: false,
             mensagem: "Verifique os dados informados.",
             erros: valid.error.flatten().fieldErrors
         });
+    }
+
+    // 3. Verificar o Turnstile
+    try {
+
+        const token = body.turnstileToken;
+
+        const captchaValid = await verifyTurnstile(token);
+
+        if (!captchaValid) {
+            return res.status(403).json({
+                sucesso: false,
+                mensagem: "Verificação de segurança inválida."
+            });
+        }
+
+    } catch (error) {
+
+        console.error("Erro na verificação Turnstile:", error);
+
+        return res.status(503).json({
+            sucesso: false,
+            mensagem: "Não foi possível verificar a segurança. Tente novamente."
+        });
 
     }
 
+    // 4. Enviar e-mail
     try {
 
         await sendEmail(valid.data);

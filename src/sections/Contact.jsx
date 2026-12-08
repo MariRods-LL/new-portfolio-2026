@@ -1,4 +1,5 @@
 import './Sections.css'
+import Turnstile from "../components/Turnstile.jsx";
 import { useState } from 'react';
 import { sendContact } from "../services/contactService"; // Add service
 import { FaLinkedin } from "react-icons/fa";
@@ -11,12 +12,14 @@ const [formData, setFormData] = useState({
     message: "",
     website: ""
 });
+    const [turnstileToken, setTurnstileToken] = useState("");
     const [loading, setLoading] = useState(false);
     const [status, setStatus] = useState("");
-  const handleChange = (e) => {
-    const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
-  };
+
+    const handleChange = (e) => {
+      const { name, value } = e.target;
+      setFormData((prev) => ({ ...prev, [name]: value }));
+    };
 
   async function handleSubmit(e) {
 
@@ -108,6 +111,7 @@ const [formData, setFormData] = useState({
     aria-hidden="true"
     className="honeypot"
 />
+ <Turnstile onVerify={setTurnstileToken} />
       <button id="button-sent" type="submit" disabled={loading}> {loading ? "Enviando..." : "Enviar"}
 </button>
 {status && (

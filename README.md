@@ -4,9 +4,9 @@
 
 ---
 
-![1796670697088](image/README/1796670697088.png)
+![1796754943454](image/README/1796754943454.png)
 
-
+*(imagem do projeto em desenvolvimento / image of the project in development)*
 
 # 🇧🇷 Versão em Português
 
@@ -15,7 +15,6 @@
 Portfólio pessoal desenvolvido para apresentar meus projetos, habilidades, certificados e experiências na área de desenvolvimento de software.
 
 O projeto utiliza **React.js** no Front-end e **Node.js com Express** no Back-end, incluindo uma API para recebimento de mensagens através de um formulário de contato integrado ao serviço de e-mail Resend.
-
 
 (Aviso:  Esse projeto segue em desenvolvimento)
 
@@ -132,7 +131,7 @@ API disponível em:
 http://localhost:3000
 ```
 
-## 👩‍💻 Autora
+## Sobre Autor
 
 Desenvolvido como projeto pessoal de portfólio e evolução profissional na área de Desenvolvimento de Sistemas.
 
@@ -237,9 +236,6 @@ TURNSTILE_SECRET_KEY=your_cloudflare_secret_key
 **Important:**
 
 - Configure your API key in the Resend dashboard.
-- Use an authorized sender email address.
-- Keep secret keys exclusively on the Back-end.
-- Never upload your `.env` file to GitHub.
 - Configure Turnstile when its integration is completed.
 
 ## ▶️ Running the Project
@@ -274,7 +270,7 @@ API available at:
 http://localhost:3000
 ```
 
-## 👩‍💻 Author
+## About Author
 
 Developed as a personal portfolio project and as part of my professional growth in Software Development.
 

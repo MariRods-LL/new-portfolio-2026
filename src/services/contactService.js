@@ -7,7 +7,8 @@ export async function sendContact(formData) {
         email: formData.email,
         subject: formData.subject,
         message: formData.message,
-        website: formData.website
+        website: formData.website,
+        turnstileToken: turnstileToken
     };
 
     const response = await fetch(`${API_URL}/api/contact`, {

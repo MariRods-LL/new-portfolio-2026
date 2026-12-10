@@ -1,3 +1,4 @@
+import type { Request, Response } from "express";
 import { z } from "zod";
 import { sendEmail } from "../services/email.service.js";
 import { verifyTurnstile } from "../services/turnstile.service.js";
@@ -27,9 +28,16 @@ const contactSchema = z.object({
 
 });
 
-export async function sendContact(req, res) {
+interface ContactRequestBody {
+    website?: unknown;
+    turnstileToken?: unknown;
+}
 
-    const body = req.body ?? {};
+export async function sendContact(
+    req: Request,
+    res: Response
+): Promise<Response> {
+    const body = req.body as ContactRequestBody;
 
     // 1. Verificar Honeypot
     if (
@@ -56,9 +64,9 @@ export async function sendContact(req, res) {
     // 3. Verificar o Turnstile
     try {
 
-        const token = body.turnstileToken;
-
-        const captchaValid = await verifyTurnstile(token);
+        const captchaValid = await verifyTurnstile(
+            typeof body.turnstileToken === "string" ? body.turnstileToken : ""
+        );
 
         if (!captchaValid) {
             return res.status(403).json({

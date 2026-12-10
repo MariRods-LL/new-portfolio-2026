@@ -40,15 +40,24 @@ html {
 
 
 section {
+     opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
     padding: 20px 5%;
     min-height: 300px;
     scroll-margin-top: 20px;
+}
+section.visible{
+    opacity: 1;
+    transform: translateY(0);
 }
 
 section h2 {
     margin-bottom: 25px;
     font-size: 30px;
 }
+
+
 
 .about-image {
     width: 150px;

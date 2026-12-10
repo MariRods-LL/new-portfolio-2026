@@ -1,28 +1,37 @@
 
 import './App.css'
-import Footer from './components/Footer.jsx'
-import Header from './components/Header.jsx'
-import About from './sections/About.jsx'
-import Skills from './sections/Skills.jsx'
-import Projects from './sections/Projects.jsx'
-import Certificates from './sections/Certificates.jsx'
-import Contact from './sections/Contact.jsx'
+import Footer from './components/Footer.tsx'
+import Header from './components/Header.tsx'
+import About from './sections/About.tsx'
+import Skills from './sections/Skills.tsx'
+import Projects from './sections/Projects.tsx'
+import Certificates from './sections/Certificates.tsx'
+import Contact from './sections/Contact.tsx'
+
+import { useRef } from "react";
+import { useScrollReveal } from "./hooks/useScrollReveal.ts";
+
 function App() {
 
-  return (
-    <>
-    <Header />
-     <main>
-                
+    const mainRef = useRef<HTMLElement | null>(null);
+
+    useScrollReveal(mainRef);
+
+    return (
+        <>
+            <Header />
+
+            <main ref={mainRef}>
                 <About />
                 <Skills />
                 <Projects />
                 <Certificates />
                 <Contact />
             </main>
-     <Footer />
-    </>
-  )
+
+            <Footer />
+        </>
+    );
 }
 
-export default App
+export default App;

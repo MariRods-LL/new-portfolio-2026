@@ -56,7 +56,7 @@ function Contact() {
 
     return (
         <section id="contato">
-            <h2>Entre em contato</h2>
+            <h2>Entre em contato!</h2>
 
             <form id="contact-form" onSubmit={submitForm}>
                 <input
@@ -116,7 +116,7 @@ function Contact() {
                 </button>
                 {status && <p className="contact-status">{status}</p>}
             </form>
-            <h3 className="contact-heading">Me acompanhe nas redes sociais!</h3>
+            <h3 className="contact-heading">Me siga para futuros projetos!</h3>
             <div className="contact-social">
                 <a href="https://www.linkedin.com/in/marianna-pereira-rodrigues-707769281" target="_blank" rel="noopener noreferrer"><FaLinkedin size={32} /></a>
                 <a href="https://github.com/MariRods-LL" target="_blank" rel="noopener noreferrer"><FaGithub size={32} /></a>

@@ -1,5 +1,5 @@
 import './Sections.css'
-import ProgrammingArt from '../assets/programmingArt.png';
+import ProgrammingArt from '../assets/ProgrammingArt.png';
 function About() {
     return (
         <section id="about">

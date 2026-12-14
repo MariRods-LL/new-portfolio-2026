@@ -52,6 +52,14 @@ Desenvolvido como projeto pessoal de portfólio e evolução profissional na ár
 
 **Objetivo:** demonstrar conhecimentos em desenvolvimento Front-end, Back-end, integração de APIs, organização de projetos e boas práticas de programação.
 
+## Deploy
+
+- O front-end é compilado e publicado no GitHub Pages pelo workflow em `.github/workflows/deploy.yml`.
+- O backend é configurado no Render pelo `render.yaml`, usando `backend/` como diretório raiz e os comandos `npm ci && npm run build` e `npm start`.
+- Configure no Render os valores de `RESEND_API_KEY`, `CONTACT_EMAIL`, `EMAIL_FROM` e `TURNSTILE_SECRET_KEY`. O blueprint define `FRONTEND_URL` como a origem do GitHub Pages.
+- Configure a variável de Actions `VITE_TURNSTILE_SITE_KEY` com a chave pública do site no Cloudflare Turnstile. O workflow já aponta o formulário para a API Render.
+- Para desenvolvimento local, copie `.env.example` para `.env` e ajuste as chaves necessárias. `VITE_API_URL` usa `http://localhost:3000` por padrão.
+
 ---
 
 # 🇺🇸 English Version
@@ -97,3 +105,11 @@ The project uses **React.js** on the Front-end and **Node.js with Express** on t
 Developed as a personal portfolio project and as part of my professional growth in Software Development.
 
 **Project Goal:** demonstrate knowledge of Front-end and Back-end development, API integration, project organization, and software development best practices.
+
+## Deployment
+
+- The front end is built and published to GitHub Pages by `.github/workflows/deploy.yml`.
+- The backend is configured on Render through `render.yaml`, using `backend/` as its root directory and `npm ci && npm run build` / `npm start` as its commands.
+- Set `RESEND_API_KEY`, `CONTACT_EMAIL`, `EMAIL_FROM`, and `TURNSTILE_SECRET_KEY` in Render. The blueprint sets `FRONTEND_URL` to the GitHub Pages origin.
+- Set the `VITE_TURNSTILE_SITE_KEY` Actions variable to the Cloudflare Turnstile public site key. The workflow points the contact form to the Render API.
+- For local development, copy `.env.example` to `.env` and set the required keys. `VITE_API_URL` defaults to `http://localhost:3000`.

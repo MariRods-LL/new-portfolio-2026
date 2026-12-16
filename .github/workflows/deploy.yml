@@ -30,7 +30,7 @@ jobs:
       - run: npm run build
         env:
           VITE_API_URL: https://new-portfolio-2026-orf9.onrender.com/
-          VITE_TURNSTILE_SITE_KEY: ${{ vars.VITE_TURNSTILE_SITE_KEY }}
+          VITE_TURNSTILE_SITE_KEY: ${{ secrets.VITE_TURNSTILE_SITE_KEY }}
 
       - uses: actions/configure-pages@v5
 

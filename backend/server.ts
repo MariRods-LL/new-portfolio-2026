@@ -11,6 +11,9 @@ const PORT = process.env.PORT || 3000;
 const allowedOrigins = [
   "http://localhost:5173",
   "https://marirods-ll.github.io/new-portfolio-2026/",
+  "https://marirods-ll.github.io/",
+  "https://new-portfolio-2026-orf9.onrender.com/api/contact",
+  "https://new-portfolio-2026-orf9.onrender.com/",
 ];
 
 app.use(cors({

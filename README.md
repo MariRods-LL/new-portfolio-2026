@@ -6,7 +6,7 @@
 
 ![1796754943454](image/README/1796754943454.png)
 
-*(imagem do projeto em desenvolvimento / image of the project in development)*
+https://marirods-ll.github.io/new-portfolio-2026/
 
 # 🇧🇷 Versão em Português
 

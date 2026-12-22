@@ -28,76 +28,86 @@ img{
     
 }
 #about {
-    background-color: #0303038f;
-
-    width: 100%;
-    margin: 100px auto;
-    padding: 30px;
-
-    display: flex;
-    flex-direction: row;
-
-    align-items: center;
-    justify-content: center;
-
-    gap: 20%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(220px, 0.75fr);
+  align-items: center;
+  gap: 48px;
 }
 
 .about-container {
-    flex: 1 -1;
-    width: 19%;
+  min-width: 0;
 }
 
 .about-container h2 {
-    font-size: 30px;
-    margin-bottom: 25px;
+  margin: 0 0 20px;
+  font-size: 2rem;
+  text-align: left;
 }
 
 .about-container p {
-    text-align: justify;
-    font-size: 15px;
-    width: 175%;
-    max-width: 600px;
+  width: 100%;
+  max-width: 680px;
+  margin: 0;
+  text-align: left;
 }
 
 .about-image {
-    width: 250px;
-    height: 250px;
-    object-fit: contain;
-    transition: all 0.3s ease-in-out;
+  justify-self: end;
+  width: min(250px, 100%) !important;
+  height: auto !important;
+  aspect-ratio: 1;
+  object-fit: contain;
+  transition: transform 0.3s ease, filter 0.3s ease;
 }
+
 .about-image:hover {
-    transform: scale(3.1);
-    transform: rotate(-5deg);
-    filter: drop-shadow(0px 0px 20px #194556);
+  transform: rotate(-5deg) scale(1.04);
+  filter: drop-shadow(0 0 20px #194556);
 }
+
 .contact-status {
-    margin-top: 15px;
-    color: #16a34a;
-    font-size: 14px;
-    width: 100%;
+  margin-top: 15px;
+  color: #16a34a;
+  font-size: 14px;
+  width: 100%;
 }
+
 .honeypot {
-    position: absolute;
-    left: -10000px;
-    width: 1px;
-    height: 1px;
-    opacity: 0;
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
 }
+
+@media (max-width: 900px) {
+  #about {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 28px;
+  }
+}
+
 @media (max-width: 600px) {
+  #about {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 22px;
+  }
 
-    section {
-        flex-direction: column;
-        align-items: center;
-    }
+  .about-container {
+    width: 100%;
+  }
 
-    .about-container {
-        width: 100%;
-    }
+  .about-container h2 {
+    text-align: center;
+  }
 
-    .about-image {
-        width: 200px;
-        height: 200px;
-    }
+  .about-container p {
+    text-align: left;
+  }
 
+  .about-image {
+    width: 180px !important;
+    margin: 0 auto;
+  }
 }

@@ -1,34 +1,127 @@
-header{
-    width: 100%;
-    margin: -10px -10px;
-    padding: 10px 2%;
-    background-color: #0b0b0ba8;
-    color: #fff;
-}
-.header-container{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0px 6%;
-}
-.header-logo{
-    font-size: 14px;
-    font-weight: bold;
-   
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  min-height: 72px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(8, 10, 11, 0.92);
+  backdrop-filter: blur(14px);
 }
 
-.header-nav a, .header-social a{
-    color: #fff;
-    text-decoration: none;
-    font-size: 14px;
+.header-container {
+  width: min(calc(100% - 48px), 1180px);
+  min-height: 72px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
 }
-.header-nav a:hover, .header-social a:hover{
-    color: #4b87af;
+
+.header-logo h1 {
+  margin: 0;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  white-space: nowrap;
 }
-.header-nav ul, .header-social ul{
-    display: flex;
-    gap: 25px;
+
+.header-nav {
+  margin-left: auto;
 }
-ul{
-    list-style: none;
+
+.header-nav a,
+.header-social a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.header-nav a {
+  font-size: 0.9rem;
+}
+
+.header-nav a:hover,
+.header-social a:hover {
+  color: #61dafb;
+}
+
+.header-nav ul,
+.header-social ul {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+}
+
+.header-social ul {
+  gap: 12px;
+}
+
+.header-social a {
+  display: grid;
+  place-items: center;
+}
+
+.header-social svg {
+  width: 24px;
+  height: 24px;
+}
+
+ul {
+  list-style: none;
+}
+
+@media (max-width: 900px) {
+  .header-container {
+    width: calc(100% - 32px);
+    gap: 16px;
+  }
+
+  .header-nav ul {
+    gap: 14px;
+  }
+
+  .header-social {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  header,
+  .header-container {
+    min-height: 64px;
+  }
+
+  .header-container {
+    width: calc(100% - 24px);
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 12px;
+    padding: 8px 0;
+  }
+
+  .header-logo {
+    width: 100%;
+    text-align: center;
+  }
+
+  .header-logo h1 {
+    font-size: 1.05rem;
+  }
+
+  .header-nav {
+    width: 100%;
+    margin: 0;
+  }
+
+  .header-nav ul {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .header-nav a {
+    display: block;
+    font-size: 0.78rem;
+  }
 }

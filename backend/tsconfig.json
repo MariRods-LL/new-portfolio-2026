@@ -1,13 +1,16 @@
 {
   "compilerOptions": {
     "composite": true,
+    "tsBuildInfoFile": "./dist/tsconfig.tsbuildinfo",
+    "rootDir": ".",
+    "outDir": "./dist",
     "target": "ES2023",
     "lib": ["ES2023"],
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
     "types": ["node"],
     "strict": true,
-    "noEmit": true,
+    "noEmit": false,
     "skipLibCheck": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,

@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL ?? "http://localhost:3000";
+const API_URL = (import.meta.env.VITE_API_URL || "https://new-portfolio-2026-orf9.onrender.com").replace(/\/+$/, "");
 
 export interface ContactFormData {
     name: string;

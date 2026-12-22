@@ -10,7 +10,7 @@ const PORT = process.env.PORT || 3000;
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://https://marirods-ll.github.io/new-portfolio-2026/",
+  "https://marirods-ll.github.io/new-portfolio-2026/",
 ];
 
 app.use(cors({

@@ -56,7 +56,7 @@ export async function sendContact(
     if (!valid.success) {
         return res.status(400).json({
             sucesso: false,
-            mensagem: "Verifique os dados informados.",
+            mensagem: "Verifique os dados informados. - a mensagem devem ter pelo menos 10 caracteres",
             erros: valid.error.flatten().fieldErrors
         });
     }

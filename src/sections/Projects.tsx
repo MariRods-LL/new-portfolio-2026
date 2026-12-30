@@ -15,7 +15,7 @@ function Projects() {
                 <div className="project-copy">
                     <h3>E-commerce Hardware</h3>
                     <p>
-                        Plataforma de e-commerce dedicada à venda de equipamentos de hardware, com foco em desempenho e confiabilidade.
+                        Plataforma de e-commerce dedicada à venda de equipamentos de hardware, com foco em desempenho e confiabilidade, usado a tecnologia Next.js.
                         (Em desenvolvimento)
                     </p>
                    

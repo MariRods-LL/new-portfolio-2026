@@ -5,6 +5,7 @@ import certificado2UNIP from '../assets/certificados/certificado4.png';
 import certificado3Senaipython from '../assets/certificados/certificado3.jpg.png';
 import certificadoBrasJava from '../assets/certificados/certificado.jpg';
 import certificado5SenaiJava from '../assets/certificados/certificado5.png';
+import certificadoSenaiPowerBI from '../assets/certificados/MICROSOFT POWER BI.png'
 function Certificates() {
     return (
         <section id="certificados">
@@ -23,6 +24,8 @@ function Certificates() {
           src={certificadoBrasJava} alt="Certificado 4" /></a>
       <a href="https://www.sp.senai.br/consulta-certificado?qrcode=40225242086/15384339" target="_blank"><img
           src={certificado5SenaiJava} alt="Certificado 5" /></a>
+          <a href="https://www.sp.senai.br/consulta-certificado?qrcode=40226156374/15781621" target="_blank"><img
+          src={certificadoSenaiPowerBI} alt="Certificado 6" /></a>
         
 
     </div>
